@@ -1,0 +1,18 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.env/
+
+.env
+
+# Database files
+data/financial_data.db
+
+# Excel exports/imports
+exports/
+*.xlsx
